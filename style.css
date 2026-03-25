@@ -1,0 +1,93 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.body{
+    background: green;
+}
+
+.main{
+border: solid 2px red;
+height: 90vh;
+margin: 20px;
+padding: 20px;
+display: flex;
+gap: 15px;
+}
+
+.left{
+border: 2px solid red;
+width:260px ;
+height: 300px;
+}
+
+.content{
+border: 2px solid red;
+width: 230px;
+height: 200px;
+margin: 10px;
+}
+
+.plus{
+border: 2px solid red;
+width: 220px;
+height: 60px;
+margin: 15px;
+}
+
+.minus{
+border: 2px solid red;
+width: 230px;
+height: 300px;
+margin: 15px 15px;
+margin-top: 20px;
+}
+
+.center{
+border: 2px solid red;
+width: 900px;
+height: 620px;
+}
+
+.kvadrat{
+border: 2px solid red;
+margin-left: 40px;
+margin-top: 20px;
+width: 680px; 
+height: 400px;
+}
+
+.uchburchak{
+border: solid red 2px ;
+margin-left: 60px;
+margin-top: 15px;
+width: 300px;
+margin-right:40px;
+height: 60px;
+}
+
+.oval{
+border: 2px solid red;
+margin-left: 60px;
+margin-right: 40px;
+margin-top: 20px;
+width: 680px;
+height: 70px;
+}
+
+.right{
+border: 2px solid red;
+margin-left: 30px;
+width: 500px;
+height: 300px;
+}
+
+.extra{
+border: 2px solid red ;
+margin-top:  30px;
+margin-right: 0px;
+width:500px;
+height: 200px;
+}
